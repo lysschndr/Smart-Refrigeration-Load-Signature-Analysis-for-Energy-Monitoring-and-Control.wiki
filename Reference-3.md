@@ -1,0 +1,1 @@
+[Piezoelectric_stacks_to_increase_the_transmitted_power_of_acoustic_power_transfer_through_metal_walls.pdf](https://github.com/user-attachments/files/17535416/Piezoelectric_stacks_to_increase_the_transmitted_power_of_acoustic_power_transfer_through_metal_walls.pdf)
