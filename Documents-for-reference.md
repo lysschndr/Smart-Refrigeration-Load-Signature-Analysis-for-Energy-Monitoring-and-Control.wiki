@@ -1,0 +1,1 @@
+[Project_power_shoe_Piezoelectric_wireless_power_transfer__A_mobile_charging_technique.pdf](https://github.com/user-attachments/files/17532667/Project_power_shoe_Piezoelectric_wireless_power_transfer__A_mobile_charging_technique.pdf)
