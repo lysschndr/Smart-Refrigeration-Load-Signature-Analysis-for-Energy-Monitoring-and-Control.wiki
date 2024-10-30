@@ -15,6 +15,7 @@ A project about power monitoring entitled Power quality monitoring system using 
 
 
 References
+
 Teng, J., Wang, S., Jiang, L., Xie, W., Fang, C., & Liu, S. (2022). An online self-correction method to improve accuracy of split-core current transformer in low-voltage distribution networks. Measurement, 195, 111052. https://doi.org/10.1016/j.measurement.2022.111052
 
 Lu, C., Zhou, H., Li, L., Yang, A., Xu, C., Ou, Z., Wang, J., Wang, X., & Tian, F. (n.d.). Split-core magnetoelectric current sensor and wireless current measurement application. Measurement, 188, 110527. https://www.sciencedirect.com/science/article/pii/S0263224121014056
