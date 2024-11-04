@@ -7,3 +7,6 @@
 [Non-Invasive_Electromagnetic_Sensor_for_Residential_Harmonic_Distortion.pdf](https://github.com/user-attachments/files/17578042/Non-Invasive_Electromagnetic_Sensor_for_Residential_Harmonic_Distortion.pdf)
 
 [A novel approach for residential load appliance identification.pdf](https://github.com/user-attachments/files/17578066/A.novel.approach.for.residential.load.appliance.identification.pdf)
+
+[Nonintrusive_appliance_load_monitoring_Review_and_outlook.pdf](https://github.com/user-attachments/files/17613637/Nonintrusive_appliance_load_monitoring_Review_and_outlook.pdf)
+
